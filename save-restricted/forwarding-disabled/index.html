@@ -12,58 +12,59 @@
 <meta property="og:type" content="article">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "HowTo", "name": "How to save posts from a Telegram channel with forwarding turned off", "step": [{"@type": "HowToStep", "text": "Open @RestrictedsaverTGbot and tap Start."}, {"@type": "HowToStep", "text": "In the channel, press on the post and tap Copy Link."}, {"@type": "HowToStep", "text": "Paste the link into the bot."}, {"@type": "HowToStep", "text": "The photo, video, file or album comes back to you. This copy can be saved and forwarded."}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Why is there no Forward button?", "acceptedAnswer": {"@type": "Answer", "text": "The channel owner turned on 'Restrict saving content'. Telegram then hides Forward and Save for everyone in that channel."}}, {"@type": "Question", "name": "Do I have to log in?", "acceptedAnswer": {"@type": "Answer", "text": "Not for public channels. Only private channels need a login, because only members can open them."}}, {"@type": "Question", "name": "Is it free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, up to 30 posts a day from public channels. Plans, paid with Telegram Stars, are for people who save more."}}, {"@type": "Question", "name": "Does the channel see that I saved a post?", "acceptedAnswer": {"@type": "Answer", "text": "The bot tells nobody. Please save only what you have the right to use, and do not repost other people's work as your own."}}]}</script>
-<style>:root{--bg:#fafaf7;--fg:#1d1d1b;--muted:#5f5f5a;--line:#e3e3dc;--accent:#1a6b4a;--btn:#1a6b4a;--btnfg:#fff}
-@media (prefers-color-scheme:dark){:root{--bg:#151514;--fg:#ececE6;--muted:#a3a39c;--line:#2c2c29;--accent:#5ec49a;--btn:#5ec49a;--btnfg:#10231a}}
-body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif}
-main{max-width:680px;margin:0 auto;padding:48px 16px 64px}h1{font-size:2rem;line-height:1.2;margin:0 0 8px}
-h2{font-size:1.15rem;margin:32px 0 8px}.sub{color:var(--muted);margin:0 0 24px}a{color:var(--accent)}
-ol,ul{padding-left:22px}li{margin:6px 0}.btn{display:inline-block;background:var(--btn);color:var(--btnfg);
-text-decoration:none;font-weight:600;padding:12px 22px;border-radius:10px;margin:8px 0}
-.note{border-left:3px solid var(--accent);padding:4px 0 4px 14px;color:var(--muted)}
-dt{font-weight:600;margin-top:14px}dd{margin:4px 0 0}footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--line);
-color:var(--muted);font-size:.9rem}</style>
+<meta name="theme-color" content="#f6fbf5" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0f1511" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<meta property="og:image" content="https://thebotverse.github.io/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/assets/site.css">
+<script src="/assets/site.js" defer></script>
 </head>
 <body>
-<main>
-  <h1>How to save posts from a Telegram channel with forwarding turned off</h1>
-  <p class="sub">The post is public, but Telegram shows no Forward or Save button. You only need the link of the post.</p>
-  <a class="btn" href="https://t.me/RestrictedsaverTGbot?start=web_rs_forward">Open @RestrictedsaverTGbot in Telegram</a>
-
-  <h2>Step by step</h2>
-  <ol>
+<a class="skip" href="#main">Skip to the text</a>
+<header class="bar"><div class="wrap"><a class="logo" href="/"><img src="/assets/favicon.svg" alt="" width="32" height="32">BotVerse</a>
+<nav aria-label="Main"><a href="/#bots">All bots</a></nav></div></header>
+<main id="main" class="wrap">
+<div class="hero"><div>
+      <nav class="crumb" aria-label="You are here"><a href="/">BotVerse</a> <span aria-hidden="true">›</span> <a href="/save-restricted/">Restricted Content Saver</a></nav>
+      <h1>How to save posts from a Telegram channel with forwarding turned off</h1>
+      <p class="sub">The post is public, but Telegram shows no Forward or Save button. You only need the link of the post.</p>
+      <a class="btn" href="https://t.me/RestrictedsaverTGbot?start=web_rs_forward"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg#send"/></svg>Open @RestrictedsaverTGbot</a>
+      <ul class="facts"><li><svg class="i" aria-hidden="true"><use href="/assets/icons.svg#check"/></svg>30 public posts a day free</li><li><svg class="i" aria-hidden="true"><use href="/assets/icons.svg#check"/></svg>Public channels: no login</li></ul>
+    </div></div>
+<section class="prose"><div class=card><h2>Step by step</h2>
+  <ol class="steps">
     <li>Open <a href="https://t.me/RestrictedsaverTGbot?start=web_rs_forward">@RestrictedsaverTGbot</a> and tap <b>Start</b>.</li>
     <li>In the channel, press on the post and tap <b>Copy Link</b>.</li>
     <li>Paste the link into the bot.</li>
     <li>The photo, video, file or album comes back to you. This copy can be saved and forwarded.</li>
   </ol>
   <p class="note">A public link looks like <code>t.me/channelname/123</code>. No login is needed for these.</p>
-
-  <h2>Many posts at once</h2>
+  </div></section>
+<section class="prose"><h2>Many posts at once</h2>
   <p>Send a range: <code>t.me/channelname/100-120</code> asks for posts 100 to 120. You can also paste several links in one message, up to 50.</p>
-
-  <h2>If it does not work</h2>
-  <ul>
+  </section>
+<section class="prose"><h2>If it does not work</h2>
+  <ul class="plain">
     <li><b>The link starts with <code>t.me/c/</code></b>: that channel is private. You need to be a member and log in once. See <a href="../private-channel-video/">how to save from a private channel</a>.</li>
     <li><b>The bot asks you to join a channel</b>: join the BotVerse channel it shows, then send the link again.</li>
     <li><b>The post was deleted</b>: nobody can get it back, the bot included.</li>
   </ul>
-
+  </section>
+<section>
   <h2>Questions</h2>
-  <dl>
-    <dt>Why is there no Forward button?</dt>
-    <dd>The channel owner turned on &#x27;Restrict saving content&#x27;. Telegram then hides Forward and Save for everyone in that channel.</dd>
-    <dt>Do I have to log in?</dt>
-    <dd>Not for public channels. Only private channels need a login, because only members can open them.</dd>
-    <dt>Is it free?</dt>
-    <dd>Yes, up to 30 posts a day from public channels. Plans, paid with Telegram Stars, are for people who save more.</dd>
-    <dt>Does the channel see that I saved a post?</dt>
-    <dd>The bot tells nobody. Please save only what you have the right to use, and do not repost other people&#x27;s work as your own.</dd>
-  </dl>
-  <p><a class="btn" href="https://t.me/RestrictedsaverTGbot?start=web_rs_forward">Start @RestrictedsaverTGbot</a></p>
-  <p><a href="../">More about the Restricted Content Saver</a></p>
-
-  <footer>BotVerse · not affiliated with Telegram. Save only content you have the right to use. ·
-  contact: <a href="mailto:thebotverse01@gmail.com">thebotverse01@gmail.com</a></footer>
+  <div class="faq">
+    <details open><summary>Why is there no Forward button?<svg class="i" aria-hidden="true"><use href="/assets/icons.svg#more"/></svg></summary><p>The channel owner turned on &#x27;Restrict saving content&#x27;. Telegram then hides Forward and Save for everyone in that channel.</p></details>
+    <details><summary>Do I have to log in?<svg class="i" aria-hidden="true"><use href="/assets/icons.svg#more"/></svg></summary><p>Not for public channels. Only private channels need a login, because only members can open them.</p></details>
+    <details><summary>Is it free?<svg class="i" aria-hidden="true"><use href="/assets/icons.svg#more"/></svg></summary><p>Yes, up to 30 posts a day from public channels. Plans, paid with Telegram Stars, are for people who save more.</p></details>
+    <details><summary>Does the channel see that I saved a post?<svg class="i" aria-hidden="true"><use href="/assets/icons.svg#more"/></svg></summary><p>The bot tells nobody. Please save only what you have the right to use, and do not repost other people&#x27;s work as your own.</p></details>
+  </div>
+  </section>
+<div class="cta"><h2>Ready? Send your first link.</h2><a class="btn" href="https://t.me/RestrictedsaverTGbot?start=web_rs_forward"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg#send"/></svg>Open @RestrictedsaverTGbot</a></div>
+<section><h2>More</h2>
+  <ul class="bots small"><li><a class="card-link" href="/save-restricted/"><span class="ico"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg#unlock"/></svg></span><b>All about the Restricted Content Saver</b></a></li><li><a class="card-link" href="/#bots"><span class="ico"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg#link"/></svg></span><b>All BotVerse bots</b></a></li></ul></section>
 </main>
+<footer class="wrap"><p>Not affiliated with Telegram. Save only content you have the right to use.</p><p>Contact: <a href="mailto:thebotverse01@gmail.com">thebotverse01@gmail.com</a></p><p>BotVerse</p></footer>
+<a class="btn fab" href="https://t.me/RestrictedsaverTGbot?start=web_rs_forward"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg#send"/></svg>Open the bot</a>
 </body>
 </html>

@@ -4,34 +4,62 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>BotVerse – Telegram downloader and tool bots</title>
-<meta name="description" content="Free Telegram bots by BotVerse: download Instagram, TikTok, X, Facebook, Pinterest and Reddit videos, save restricted Telegram posts, convert files, save files to Google Drive.">
+<meta name="description" content="Telegram bots by BotVerse, free to start: download Instagram, TikTok, X, Facebook, Pinterest and Reddit videos, save restricted Telegram posts, convert files, save files to Google Drive.">
+<meta property="og:title" content="BotVerse – Telegram downloader and tool bots">
+<meta property="og:description" content="Send a link, get the file. Nine Telegram bots for videos, photos, restricted posts, files and Google Drive.">
+<meta property="og:url" content="https://thebotverse.github.io/">
+<meta property="og:type" content="website">
 <link rel="canonical" href="https://thebotverse.github.io/">
-<style>:root{--bg:#fafaf7;--fg:#1d1d1b;--muted:#5f5f5a;--line:#e3e3dc;--accent:#1a6b4a;--btn:#1a6b4a;--btnfg:#fff}
-@media (prefers-color-scheme:dark){:root{--bg:#151514;--fg:#ececE6;--muted:#a3a39c;--line:#2c2c29;--accent:#5ec49a;--btn:#5ec49a;--btnfg:#10231a}}
-body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif}
-main{max-width:680px;margin:0 auto;padding:48px 16px 64px}h1{font-size:2rem;line-height:1.2;margin:0 0 8px}
-h2{font-size:1.15rem;margin:32px 0 8px}.sub{color:var(--muted);margin:0 0 24px}a{color:var(--accent)}
-ol,ul{padding-left:22px}li{margin:6px 0}.btn{display:inline-block;background:var(--btn);color:var(--btnfg);
-text-decoration:none;font-weight:600;padding:12px 22px;border-radius:10px;margin:8px 0}
-dt{font-weight:600;margin-top:14px}dd{margin:4px 0 0}footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--line);
-color:var(--muted);font-size:.9rem}</style>
+<meta name="theme-color" content="#f6fbf5" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0f1511" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<meta property="og:image" content="https://thebotverse.github.io/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/assets/site.css">
+<script src="/assets/site.js" defer></script>
 </head>
 <body>
-<main>
-  <h1>BotVerse</h1>
-  <p class="sub">Telegram bots that download videos and photos, save restricted posts and convert files. Send a link, get the file.</p>
-  <ul>
-    <li><a href="instagram/"><b>Instagram Downloader</b></a>: Download Instagram Reels, posts, photos and stories in HD inside Telegram. Send the link, get the file. Free downloads every day.</li>
-    <li><a href="tiktok/"><b>TikTok Downloader</b></a>: Download TikTok videos in HD inside Telegram. Send the TikTok link and get the video back in seconds. Free.</li>
-    <li><a href="x-twitter/"><b>X / Twitter Downloader</b></a>: Download videos, GIFs and photos from X (Twitter) in HD inside Telegram. Send the post link, get the file. Free daily downloads.</li>
-    <li><a href="facebook/"><b>Facebook Downloader</b></a>: Download Facebook videos and Reels in HD inside Telegram. Send the link, get the video. Free, no login.</li>
-    <li><a href="pinterest/"><b>Pinterest Downloader</b></a>: Download Pinterest videos, images and GIFs in original quality inside Telegram. Whole boards too. No watermark, no login.</li>
-    <li><a href="reddit/"><b>Reddit Downloader</b></a>: Download Reddit videos with sound, GIFs and images inside Telegram. Send the post link, get the file. Free.</li>
-    <li><a href="save-restricted/"><b>Restricted Content Saver</b></a>: A Telegram bot that saves posts from channels that block saving and forwarding. Public channels right away, private ones you are a member of after a one-time login.</li>
-    <li><a href="file-converter/"><b>SwapFile – File Converter</b></a>: Convert files inside Telegram: Word, PowerPoint and Excel to PDF and back, images to PDF, JPG PNG WebP HEIC, compress video. Free.</li>
-    <li><a href="drive-saver/"><b>Drive Saver</b></a>: save any Telegram file to your own Google Drive (<a href="drive-saver/privacy">privacy</a>).</li>
-  </ul>
-  <footer>BotVerse · contact: <a href="mailto:thebotverse01@gmail.com">thebotverse01@gmail.com</a></footer>
+<a class="skip" href="#main">Skip to the text</a>
+<header class="bar"><div class="wrap"><a class="logo" href="/"><img src="/assets/favicon.svg" alt="" width="32" height="32">BotVerse</a>
+<nav aria-label="Main"><a href="/#bots">All bots</a></nav></div></header>
+<main id="main" class="wrap">
+<div class="hero two"><div>
+      <h1>Send a link, get the file</h1>
+      <p class="sub">Nine Telegram bots that download videos and photos, save restricted posts and convert files. Free to start, no extra app.</p>
+      <div class="find">
+        <label for="link">Which bot do I need? Paste your link</label>
+        <div class="field"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg#link"/></svg><input id="link" type="url" inputmode="url" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="https://"></div>
+        <div class="found" id="found" aria-live="polite">Works with Instagram, TikTok, X, Facebook, Pinterest, Reddit and Telegram links.</div>
+      </div>
+    </div><div class="chat" aria-hidden="true">
+      <div class="msg me">instagram.com/reel/DgcAXV…</div>
+      <div class="msg">⏳ One moment…</div>
+      <div class="msg file"><div class="pic"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg#play"/></svg></div><p>Reel · original quality</p></div>
+    </div></div>
+<section id="bots"><h2>Download from a link</h2>
+  <ul class="bots">
+    <li><a class="card-link" href="/instagram/"><span class="ico"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg#camera"/></svg></span><b>Instagram Downloader</b><span class="d">Reels, posts, photos and stories in original quality.</span></a></li>
+    <li><a class="card-link" href="/tiktok/"><span class="ico"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg#music"/></svg></span><b>TikTok Downloader</b><span class="d">Videos without the watermark, and photo slideshows.</span></a></li>
+    <li><a class="card-link" href="/x-twitter/"><span class="ico"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg#tag"/></svg></span><b>X / Twitter Downloader</b><span class="d">Videos, GIFs and photos from any public post.</span></a></li>
+    <li><a class="card-link" href="/facebook/"><span class="ico"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg#video"/></svg></span><b>Facebook Downloader</b><span class="d">Videos and Reels in HD from public posts.</span></a></li>
+    <li><a class="card-link" href="/pinterest/"><span class="ico"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg#pin"/></svg></span><b>Pinterest Downloader</b><span class="d">Videos, pictures and GIFs. Whole boards too.</span></a></li>
+    <li><a class="card-link" href="/reddit/"><span class="ico"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg#forum"/></svg></span><b>Reddit Downloader</b><span class="d">Videos with sound, galleries and GIFs.</span></a></li>
+  </ul></section>
+<section><h2>Telegram posts and files</h2>
+  <ul class="bots">
+    <li><a class="card-link" href="/save-restricted/"><span class="ico"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg#unlock"/></svg></span><b>Restricted Content Saver</b><span class="d">Posts from channels that block saving and forwarding.</span></a></li>
+    <li><a class="card-link" href="/file-converter/"><span class="ico"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg#swap"/></svg></span><b>SwapFile – File Converter</b><span class="d">Word, PowerPoint and Excel to PDF and back, pictures, video.</span></a></li>
+    <li><a class="card-link" href="/drive-saver/"><span class="ico"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg#cloud"/></svg></span><b>Drive Saver</b><span class="d">Any Telegram file, saved to your own Google Drive.</span></a></li>
+  </ul></section>
+<section><h2>Step-by-step guides</h2>
+  <ul class="bots small">
+    <li><a class="card-link" href="/instagram/download-reel/"><span class="ico"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg#doc"/></svg></span><b>Save an Instagram Reel</b></a></li>
+    <li><a class="card-link" href="/tiktok/save-slideshow/"><span class="ico"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg#doc"/></svg></span><b>Save a TikTok slideshow</b></a></li>
+    <li><a class="card-link" href="/x-twitter/download-video/"><span class="ico"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg#doc"/></svg></span><b>Save a video from X</b></a></li>
+    <li><a class="card-link" href="/save-restricted/forwarding-disabled/"><span class="ico"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg#doc"/></svg></span><b>Save posts with forwarding off</b></a></li>
+    <li><a class="card-link" href="/save-restricted/private-channel-video/"><span class="ico"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg#doc"/></svg></span><b>Save from a private channel</b></a></li>
+  </ul></section>
 </main>
+<footer class="wrap"><p>Not affiliated with the sites named here. Save only content you have the right to use.</p><p>Contact: <a href="mailto:thebotverse01@gmail.com">thebotverse01@gmail.com</a> · <a href="/drive-saver/privacy">Drive Saver privacy</a></p></footer>
 </body>
 </html>

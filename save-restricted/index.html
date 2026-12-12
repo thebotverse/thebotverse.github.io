@@ -11,53 +11,69 @@
 <meta property="og:url" content="https://thebotverse.github.io/save-restricted/">
 <meta property="og:type" content="website">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Is the login safe?","acceptedAnswer":{"@type":"Answer","text":"It is Telegram's own login. Your number and code go only to Telegram, and /logout deletes the session completely."}},{"@type":"Question","name":"Can it open channels I am not in?","acceptedAnswer":{"@type":"Answer","text":"No. It can only open what your own account can see."}}]}</script>
-<style>:root{--bg:#fafaf7;--fg:#1d1d1b;--muted:#5f5f5a;--line:#e3e3dc;--accent:#1a6b4a;--btn:#1a6b4a;--btnfg:#fff}
-@media (prefers-color-scheme:dark){:root{--bg:#151514;--fg:#ececE6;--muted:#a3a39c;--line:#2c2c29;--accent:#5ec49a;--btn:#5ec49a;--btnfg:#10231a}}
-body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif}
-main{max-width:680px;margin:0 auto;padding:48px 16px 64px}h1{font-size:2rem;line-height:1.2;margin:0 0 8px}
-h2{font-size:1.15rem;margin:32px 0 8px}.sub{color:var(--muted);margin:0 0 24px}a{color:var(--accent)}
-ol,ul{padding-left:22px}li{margin:6px 0}.btn{display:inline-block;background:var(--btn);color:var(--btnfg);
-text-decoration:none;font-weight:600;padding:12px 22px;border-radius:10px;margin:8px 0}
-dt{font-weight:600;margin-top:14px}dd{margin:4px 0 0}footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--line);
-color:var(--muted);font-size:.9rem}</style>
+<meta name="theme-color" content="#f6fbf5" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0f1511" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<meta property="og:image" content="https://thebotverse.github.io/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/assets/site.css">
+<script src="/assets/site.js" defer></script>
 </head>
 <body>
-<main>
-  <h1>Save Telegram posts that can&#x27;t be saved or forwarded</h1>
-  <p class="sub">Some Telegram channels turn on &#x27;restrict saving content&#x27;. Send this bot the post link and it sends the post back to you.</p>
-  <a class="btn" href="https://t.me/RestrictedsaverTGbot?start=web_rs">Open @RestrictedsaverTGbot in Telegram</a>
-
-  <h2>How it works</h2>
-  <ol>
+<a class="skip" href="#main">Skip to the text</a>
+<header class="bar"><div class="wrap"><a class="logo" href="/"><img src="/assets/favicon.svg" alt="" width="32" height="32">BotVerse</a>
+<nav aria-label="Main"><a href="/#bots">All bots</a></nav></div></header>
+<main id="main" class="wrap">
+<div class="hero two"><div>
+      <nav class="crumb" aria-label="You are here"><a href="/">BotVerse</a> <span aria-hidden="true">›</span> <span>Restricted Content Saver</span></nav>
+      <h1>Save Telegram posts that can&#x27;t be saved or forwarded</h1>
+      <p class="sub">Some Telegram channels turn on &#x27;restrict saving content&#x27;. Send this bot the post link and it sends the post back to you.</p>
+      <a class="btn" href="https://t.me/RestrictedsaverTGbot?start=web_rs"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg#send"/></svg>Open @RestrictedsaverTGbot</a>
+      <ul class="facts"><li><svg class="i" aria-hidden="true"><use href="/assets/icons.svg#check"/></svg>30 public posts a day free</li><li><svg class="i" aria-hidden="true"><use href="/assets/icons.svg#check"/></svg>Public channels: no login</li></ul>
+    </div><div class="chat" aria-hidden="true">
+      <div class="msg me">t.me/channelname/123</div>
+      <div class="msg">⏳ One moment…</div>
+      <div class="msg file"><div class="pic"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg#play"/></svg></div><p>The post, ready to save</p></div>
+    </div></div>
+<section><div class="pair">
+  <div class="card"><h2>How it works</h2>
+  <ol class="steps">
     <li>Open <a href="https://t.me/RestrictedsaverTGbot?start=web_rs">@RestrictedsaverTGbot</a> in Telegram and tap <b>Start</b>.</li>
     <li>Copy the link of the post or video and send it to the bot.</li>
     <li>The bot sends the file back to you in the chat.</li>
-  </ol>
-
-  <h2>What it does</h2>
-  <ul>
-    <li>Public channels: works right away</li>
-    <li>Private channels you are a member of: after a one-time official Telegram login</li>
-    <li>Videos, photos, files and albums</li>
-    <li>Your login is stored encrypted; /logout deletes it</li>
-    <li>Free daily saves; Premium for more</li>
-  </ul>
-
-  <p>Private channel? See <a href="private-channel-video/">how to download a video from a private Telegram channel</a>, step by step.</p>
-  <p>Public channel with no Forward button? See <a href="forwarding-disabled/">how to save posts when forwarding is turned off</a>.</p>
+  </ol></div>
+  <div class="card"><h2>What it does</h2>
+  <ul class="checks">
+    <li><svg class="i" aria-hidden="true"><use href="/assets/icons.svg#check"/></svg><span>Public channels: works right away</span></li>
+    <li><svg class="i" aria-hidden="true"><use href="/assets/icons.svg#check"/></svg><span>Private channels you are a member of: after a one-time official Telegram login</span></li>
+    <li><svg class="i" aria-hidden="true"><use href="/assets/icons.svg#check"/></svg><span>Videos, photos, files and albums</span></li>
+    <li><svg class="i" aria-hidden="true"><use href="/assets/icons.svg#check"/></svg><span>Your login is stored encrypted; /logout deletes it</span></li>
+    <li><svg class="i" aria-hidden="true"><use href="/assets/icons.svg#check"/></svg><span>Free daily saves; Premium for more</span></li>
+  </ul></div>
+  </div>
+  <p class="guide"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg#doc"/></svg><span>Private channel? See <a href="private-channel-video/">how to download a video from a private Telegram channel</a>, step by step.</span></p>
+  <p class="guide"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg#doc"/></svg><span>Public channel with no Forward button? See <a href="forwarding-disabled/">how to save posts when forwarding is turned off</a>.</span></p></section>
+<section>
   <h2>Questions</h2>
-  <dl>
-    <dt>Is the login safe?</dt><dd>It is Telegram&#x27;s own login. Your number and code go only to Telegram, and /logout deletes the session completely.</dd>
-    <dt>Can it open channels I am not in?</dt><dd>No. It can only open what your own account can see.</dd>
-  </dl>
-
-  <p><a class="btn" href="https://t.me/RestrictedsaverTGbot?start=web_rs">Start @RestrictedsaverTGbot</a></p>
-
-  <h2>More BotVerse bots</h2>
-  <p><a href="../instagram/">Instagram Downloader</a> · <a href="../tiktok/">TikTok Downloader</a> · <a href="../x-twitter/">X / Twitter Downloader</a> · <a href="../facebook/">Facebook Downloader</a> · <a href="../pinterest/">Pinterest Downloader</a> · <a href="../reddit/">Reddit Downloader</a> · <a href="../file-converter/">SwapFile – File Converter</a> · <a href="../drive-saver/">Drive Saver</a></p>
-
-  <footer>BotVerse · not affiliated with Telegram. Save only content you have the right to use. ·
-  contact: <a href="mailto:thebotverse01@gmail.com">thebotverse01@gmail.com</a></footer>
+  <div class="faq">
+    <details open><summary>Is the login safe?<svg class="i" aria-hidden="true"><use href="/assets/icons.svg#more"/></svg></summary><p>It is Telegram&#x27;s own login. Your number and code go only to Telegram, and /logout deletes the session completely.</p></details>
+    <details><summary>Can it open channels I am not in?<svg class="i" aria-hidden="true"><use href="/assets/icons.svg#more"/></svg></summary><p>No. It can only open what your own account can see.</p></details>
+  </div>
+  </section>
+<div class="cta"><h2>Ready? Send your first link.</h2><a class="btn" href="https://t.me/RestrictedsaverTGbot?start=web_rs"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg#send"/></svg>Open @RestrictedsaverTGbot</a></div>
+<section><h2>More BotVerse bots</h2>
+  <ul class="bots small">
+    <li><a class="card-link" href="/instagram/"><span class="ico"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg#camera"/></svg></span><b>Instagram Downloader</b></a></li>
+    <li><a class="card-link" href="/tiktok/"><span class="ico"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg#music"/></svg></span><b>TikTok Downloader</b></a></li>
+    <li><a class="card-link" href="/x-twitter/"><span class="ico"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg#tag"/></svg></span><b>X / Twitter Downloader</b></a></li>
+    <li><a class="card-link" href="/facebook/"><span class="ico"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg#video"/></svg></span><b>Facebook Downloader</b></a></li>
+    <li><a class="card-link" href="/pinterest/"><span class="ico"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg#pin"/></svg></span><b>Pinterest Downloader</b></a></li>
+    <li><a class="card-link" href="/reddit/"><span class="ico"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg#forum"/></svg></span><b>Reddit Downloader</b></a></li>
+    <li><a class="card-link" href="/file-converter/"><span class="ico"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg#swap"/></svg></span><b>SwapFile – File Converter</b></a></li>
+    <li><a class="card-link" href="/drive-saver/"><span class="ico"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg#cloud"/></svg></span><b>Drive Saver</b></a></li>
+  </ul></section>
 </main>
+<footer class="wrap"><p>Not affiliated with Telegram. Save only content you have the right to use.</p><p>Contact: <a href="mailto:thebotverse01@gmail.com">thebotverse01@gmail.com</a></p><p>BotVerse</p></footer>
+<a class="btn fab" href="https://t.me/RestrictedsaverTGbot?start=web_rs"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg#send"/></svg>Open the bot</a>
 </body>
 </html>

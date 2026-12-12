@@ -12,29 +12,32 @@
 <meta property="og:type" content="article">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"HowTo","name":"Download a video from a private Telegram channel","step":[{"@type":"HowToStep","text":"Open @RestrictedsaverTGbot in Telegram and tap Start."},{"@type":"HowToStep","text":"Send /login and log in with your own Telegram account (number, then the code Telegram sends you)."},{"@type":"HowToStep","text":"In the private channel, open the video, tap the three dots and Copy Link."},{"@type":"HowToStep","text":"Send the link to the bot. It sends the video back to you."}]}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Why can't I save or forward videos from some Telegram channels?","acceptedAnswer":{"@type":"Answer","text":"The channel owner turned on 'Restrict saving content'. Telegram then hides the save and forward buttons for everyone in that channel."}},{"@type":"Question","name":"Why does the bot need a login for private channels?","acceptedAnswer":{"@type":"Answer","text":"A private channel can only be opened by its members. The bot opens it as you, so it needs your own Telegram login. It can never open a channel you are not in."}},{"@type":"Question","name":"Is the login safe?","acceptedAnswer":{"@type":"Answer","text":"It is Telegram's own login. Your number and code go only to Telegram, the session is stored encrypted, and /logout deletes it completely. You can also end it any time in Telegram under Settings, Devices."}}]}</script>
-<style>:root{--bg:#fafaf7;--fg:#1d1d1b;--muted:#5f5f5a;--line:#e3e3dc;--accent:#1a6b4a;--btn:#1a6b4a;--btnfg:#fff}
-@media (prefers-color-scheme:dark){:root{--bg:#151514;--fg:#ececE6;--muted:#a3a39c;--line:#2c2c29;--accent:#5ec49a;--btn:#5ec49a;--btnfg:#10231a}}
-body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif}
-main{max-width:680px;margin:0 auto;padding:48px 16px 64px}h1{font-size:2rem;line-height:1.2;margin:0 0 8px}
-h2{font-size:1.15rem;margin:32px 0 8px}.sub{color:var(--muted);margin:0 0 24px}a{color:var(--accent)}
-ol,ul{padding-left:22px}li{margin:6px 0}.btn{display:inline-block;background:var(--btn);color:var(--btnfg);
-text-decoration:none;font-weight:600;padding:12px 22px;border-radius:10px;margin:8px 0}
-.note{border-left:3px solid var(--accent);padding:4px 0 4px 14px;color:var(--muted)}
-dt{font-weight:600;margin-top:14px}dd{margin:4px 0 0}footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--line);
-color:var(--muted);font-size:.9rem}</style>
+<meta name="theme-color" content="#f6fbf5" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0f1511" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<meta property="og:image" content="https://thebotverse.github.io/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/assets/site.css">
+<script src="/assets/site.js" defer></script>
 </head>
 <body>
-<main>
-  <h1>How to download a video from a private Telegram channel</h1>
-  <p class="sub">You are a member of a private channel, but the video has no save or forward button. Here is how to get it, step by step.</p>
-  <a class="btn" href="https://t.me/RestrictedsaverTGbot?start=web_rs_private">Open @RestrictedsaverTGbot in Telegram</a>
-
-  <h2>Why the save button is missing</h2>
+<a class="skip" href="#main">Skip to the text</a>
+<header class="bar"><div class="wrap"><a class="logo" href="/"><img src="/assets/favicon.svg" alt="" width="32" height="32">BotVerse</a>
+<nav aria-label="Main"><a href="/#bots">All bots</a></nav></div></header>
+<main id="main" class="wrap">
+<div class="hero"><div>
+      <nav class="crumb" aria-label="You are here"><a href="/">BotVerse</a> <span aria-hidden="true">›</span> <a href="/save-restricted/">Restricted Content Saver</a></nav>
+      <h1>How to download a video from a private Telegram channel</h1>
+      <p class="sub">You are a member of a private channel, but the video has no save or forward button. Here is how to get it, step by step.</p>
+      <a class="btn" href="https://t.me/RestrictedsaverTGbot?start=web_rs_private"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg#send"/></svg>Open @RestrictedsaverTGbot</a>
+      <ul class="facts"><li><svg class="i" aria-hidden="true"><use href="/assets/icons.svg#check"/></svg>30 public posts a day free</li><li><svg class="i" aria-hidden="true"><use href="/assets/icons.svg#check"/></svg>Public channels: no login</li></ul>
+    </div></div>
+<section class="prose"><h2>Why the save button is missing</h2>
   <p>The channel owner turned on <b>Restrict saving content</b>. Telegram then hides Save, Forward and screenshots for
   everyone in the channel. The video is still there; Telegram just won't let you keep it directly.</p>
-
-  <h2>Step by step</h2>
-  <ol>
+  </section>
+<section class="prose"><div class=card><h2>Step by step</h2>
+  <ol class="steps">
     <li>Open <a href="https://t.me/RestrictedsaverTGbot?start=web_rs_private">@RestrictedsaverTGbot</a> and tap <b>Start</b>.</li>
     <li>Send <b>/login</b>. Share your number (or type it with the country code, like +92…), then tap the code
     Telegram sends you on the bot's keypad. If your account has a two-step password, the bot asks for it next.</li>
@@ -43,28 +46,27 @@ color:var(--muted);font-size:.9rem}</style>
     <li>Paste the link into the bot. It sends the video back to you, and now you can save it.</li>
   </ol>
   <p class="note">Public channels need no login at all: just send the post link (it looks like <code>t.me/channelname/123</code>).</p>
-
-  <h2>If it does not work</h2>
-  <ul>
+  </div></section>
+<section class="prose"><h2>If it does not work</h2>
+  <ul class="plain">
     <li><b>"Your login has ended"</b>: the login was closed in Telegram (Settings → Devices) or expired. Send /login again.</li>
     <li><b>The code is refused</b>: tap it on the bot's keypad. Do not type or forward the code in a chat: Telegram can cancel a code that was sent in a message.</li>
     <li><b>The link is from a channel you left</b>: the bot can only open what your own account can open. Join again first.</li>
   </ul>
-
+  </section>
+<section>
   <h2>Questions</h2>
-  <dl>
-    <dt>Why does the bot need a login for private channels?</dt>
-    <dd>Only members can open a private channel. The bot opens it as you, so it needs your own Telegram login. It can never open a channel you are not in.</dd>
-    <dt>Is the login safe?</dt>
-    <dd>It is Telegram's own login. Your number and code go only to Telegram, the session is stored encrypted, and /logout deletes it completely. You can also end it any time in Telegram under Settings → Devices.</dd>
-    <dt>Is it free?</dt>
-    <dd>You get free saves every day. Premium, paid with Telegram Stars, is for people who save a lot.</dd>
-  </dl>
-  <p><a class="btn" href="https://t.me/RestrictedsaverTGbot?start=web_rs_private">Start @RestrictedsaverTGbot</a></p>
-  <p><a href="../">More about the Restricted Content Saver</a></p>
-
-  <footer>BotVerse · not affiliated with Telegram. Save only content you have the right to use. ·
-  contact: <a href="mailto:thebotverse01@gmail.com">thebotverse01@gmail.com</a></footer>
+  <div class="faq">
+    <details open><summary>Why does the bot need a login for private channels?<svg class="i" aria-hidden="true"><use href="/assets/icons.svg#more"/></svg></summary><p>Only members can open a private channel. The bot opens it as you, so it needs your own Telegram login. It can never open a channel you are not in.</p></details>
+    <details><summary>Is the login safe?<svg class="i" aria-hidden="true"><use href="/assets/icons.svg#more"/></svg></summary><p>It is Telegram's own login. Your number and code go only to Telegram, the session is stored encrypted, and /logout deletes it completely. You can also end it any time in Telegram under Settings → Devices.</p></details>
+    <details><summary>Is it free?<svg class="i" aria-hidden="true"><use href="/assets/icons.svg#more"/></svg></summary><p>You get free saves every day. Premium, paid with Telegram Stars, is for people who save a lot.</p></details>
+  </div>
+  </section>
+<div class="cta"><h2>Ready? Send your first link.</h2><a class="btn" href="https://t.me/RestrictedsaverTGbot?start=web_rs_private"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg#send"/></svg>Open @RestrictedsaverTGbot</a></div>
+<section><h2>More</h2>
+  <ul class="bots small"><li><a class="card-link" href="/save-restricted/"><span class="ico"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg#unlock"/></svg></span><b>All about the Restricted Content Saver</b></a></li><li><a class="card-link" href="/#bots"><span class="ico"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg#link"/></svg></span><b>All BotVerse bots</b></a></li></ul></section>
 </main>
+<footer class="wrap"><p>Not affiliated with Telegram. Save only content you have the right to use.</p><p>Contact: <a href="mailto:thebotverse01@gmail.com">thebotverse01@gmail.com</a></p><p>BotVerse</p></footer>
+<a class="btn fab" href="https://t.me/RestrictedsaverTGbot?start=web_rs_private"><svg class="i" aria-hidden="true"><use href="/assets/icons.svg#send"/></svg>Open the bot</a>
 </body>
 </html>
